@@ -1,0 +1,90 @@
+export const portfolioData = [
+  {
+    id: "nova-commerce",
+    title: "NovaMart Global E-Commerce Platform",
+    category: "E-Commerce",
+    projectType: "E-Commerce Website (Demo Portfolio Work)",
+    summary:
+      "A headless multi-currency e-commerce storefront featuring instant faceted search, 3D product previews, and a streamlined one-page checkout flow.",
+    techTags: ["React", "Tailwind CSS", "Node.js", "Express", "MySQL"],
+    highlights: ["Multi-currency checkout", "Sub-second catalog filtering", "Inventory sync API"],
+    gradient: "from-cyan-500/25 via-blue-600/20 to-purple-600/25",
+    accentColor: "#22D3EE",
+    previewType: "ecommerce",
+  },
+  {
+    id: "medcore-hms",
+    title: "MedCore Hospital Management System",
+    category: "Enterprise Software",
+    projectType: "Hospital Management System (Demo Portfolio Work)",
+    summary:
+      "Unified clinical operations platform covering patient scheduling, digital medical records, pharmacy inventory, and role-based doctor dashboards.",
+    techTags: ["React", "Express.js", "MySQL", "Zero-Trust Auth", "REST API"],
+    highlights: ["Role-based clinical access", "Real-time ward & bed tracking", "Audit-logged records"],
+    gradient: "from-blue-600/25 via-indigo-600/20 to-cyan-500/25",
+    accentColor: "#2563EB",
+    previewType: "hospital",
+  },
+  {
+    id: "finvault-banking",
+    title: "FinVault Digital Banking Dashboard",
+    category: "FinTech & Analytics",
+    projectType: "Banking Dashboard (Demo Portfolio Work)",
+    summary:
+      "Real-time treasury and retail banking analytics interface featuring cashflow telemetry, fraud-alert scoring, and encrypted multi-account transfers.",
+    techTags: ["React", "Three.js", "GSAP", "Node.js", "Cybersecurity"],
+    highlights: ["Live fraud anomaly indicators", "Interactive portfolio charts", "Encrypted API layer"],
+    gradient: "from-purple-600/25 via-blue-600/20 to-indigo-800/25",
+    accentColor: "#8B5CF6",
+    previewType: "banking",
+  },
+  {
+    id: "apex-corporate",
+    title: "Apex Global Consulting Web Experience",
+    category: "Web Development",
+    projectType: "Business Website (Demo Portfolio Work)",
+    summary:
+      "High-converting corporate flagship website built for an international advisory firm with interactive 3D visuals, SEO schema, and lead routing.",
+    techTags: ["React", "Vite", "Tailwind CSS", "Framer Motion", "Technical SEO"],
+    highlights: ["Interactive 3D hero stage", "Multi-region SEO setup", "Modular CMS architecture"],
+    gradient: "from-sky-500/25 via-blue-700/20 to-purple-700/25",
+    accentColor: "#38BDF8",
+    previewType: "business",
+  },
+  {
+    id: "pulsefit-mobile",
+    title: "PulseSync Cross-Platform Mobile App",
+    category: "Mobile Apps",
+    projectType: "Mobile Application (Demo Portfolio Work)",
+    summary:
+      "Sleek iOS & Android companion app delivering real-time telemetry, offline sync, biometric login, and adaptive dark-mode UI components.",
+    techTags: ["React Native", "Node.js", "Cloud Sync", "UI/UX Design", "Push API"],
+    highlights: ["Offline-first state sync", "Biometric authentication", "60fps gesture navigation"],
+    gradient: "from-violet-600/25 via-fuchsia-600/15 to-blue-600/25",
+    accentColor: "#A855F7",
+    previewType: "mobile",
+  },
+  {
+    id: "aegis-ai-ops",
+    title: "Aegis AI Command & Automation Hub",
+    category: "AI & Cloud",
+    projectType: "AI Dashboard (Demo Portfolio Work)",
+    summary:
+      "Enterprise AI operations console orchestrating autonomous support agents, LLM prompt pipelines, cloud GPU telemetry, and workflow triggers.",
+    techTags: ["React", "Python / Node", "AI Agents", "Cloud Kubernetes", "GSAP"],
+    highlights: ["Live agent workflow monitor", "Token & latency telemetry", "Automated escalation rules"],
+    gradient: "from-cyan-400/25 via-indigo-600/20 to-purple-600/25",
+    accentColor: "#22D3EE",
+    previewType: "ai",
+  },
+];
+
+export const portfolioCategories = [
+  "All",
+  "E-Commerce",
+  "Enterprise Software",
+  "FinTech & Analytics",
+  "Web Development",
+  "Mobile Apps",
+  "AI & Cloud",
+];
